@@ -6,11 +6,11 @@ On this page you will find information to deploy the entire project using docker
 - [Deploy](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#deploy)
 - [The web](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#the-web)
 - [Social Network](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#social-network)
- - [Run tests](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#run-tests)
- - [Run coverage](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#run-coverage)
+   - [Run tests](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#run-tests)
+   - [Run coverage](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#run-coverage)
 - [Smart Contracts](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#smart-contracts)
- - [Run tests](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#run-tests-1)
- - [Run coverage](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#run-coverage-1)
+   - [Run tests](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#run-tests-1)
+   - [Run coverage](https://github.com/VictorNS69/blockchainProject/wiki/How-to-run-the-web-with-Docker#run-coverage-1)
 
 ## Requirements
 To run this project with docker, you just need to install _docker_ and _docker-compose_. You can install both with the following command:
