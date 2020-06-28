@@ -26,7 +26,7 @@ Once the deploy is over, you will find several containers:
 - **db**: The [postgresSQL](https://www.postgresql.org/) database used by the web
 - [**redis**](https://redis.io/): Message broker
 - [**celery**](https://docs.celeryproject.org/en/stable/): Task manager queue
-- [**ganache**](https://www.trufflesuite.com/ganache): Local
+- [**ganache**](https://www.trufflesuite.com/ganache): Local blockchain
 - **smart_contracts**: This container will be exited. It's function is to deploy the smart contracts from [blockchain](https://github.com/VictorNS69/blockchainProject/tree/master/blockchain).
 
 ## The web
